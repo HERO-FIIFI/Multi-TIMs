@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: multi-tim
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/multitim_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  # Multi-tenancy configuration
+  tenant:
+    identifier-column: tenant_id
+
+server:
+  port: 8080
+
+# JWT Configuration
+jwt:
+  secret: YourSecretKeyForJWTTokenGenerationMustBeLongEnoughAndSecure2024
+  expiration: 86400000  # 24 hours
+  refresh-expiration: 604800000  # 7 days
+
+# API Documentation
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+
+# Logging
+logging:
+  level:
+    com.multitim: DEBUG
+    org.springframework.security: DEBUG

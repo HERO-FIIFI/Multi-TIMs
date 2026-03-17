@@ -1,0 +1,16 @@
+Java: Multi-Tenant Inventory Management System (Spring Boot)
+Java is the standard for complex business logic. Build a SaaS-ready Inventory API that supports "Multi-Tenancy" (multiple companies using one database but never seeing each other's data).
+
+The Concept: A RESTful API where different "Orgs" can manage products, warehouses, and stock levels.
+
+Why it shines: It shows you can handle Enterprise Patterns: Dependency Injection, Data Security (Row-Level Security), and complex Database Relations.
+
+Core Features:
+
+Role-Based Access Control (RBAC): Admin vs. Viewer permissions using Spring Security.
+
+Audit Logging: Automatically record who changed the stock levels and when (crucial for real-world audit trails).
+
+API Documentation: Full Swagger/OpenAPI integration.
+
+Tech Stack: Java 21, Spring Boot 3, PostgreSQL, and Hibernate/JPA.
